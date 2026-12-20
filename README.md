@@ -4,7 +4,14 @@
 
 ### 🔗 Entrega
 
-## [https://oplesk-crud-882.vercel.app/](https://oplesk-crud-882.vercel.app/)
+**1. 💻 Código del proyecto**
+[https://github.com/Pete882/oplesk-crud-pedro-1](https://github.com/Pete882/oplesk-crud-pedro-1)
+
+**2. 📸 Capturas del proyecto**
+[https://github.com/Pete882/capturas-crud-pedro](https://github.com/Pete882/capturas-crud-pedro)
+
+**3. 🚀 Demo en Vercel**
+[https://oplesk-crud-882.vercel.app/](https://oplesk-crud-882.vercel.app/)
 
 </div>
 
